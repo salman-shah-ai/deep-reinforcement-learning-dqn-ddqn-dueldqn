@@ -21,5 +21,5 @@ The following openai environment were tested:
 4. cuDNN 7.1.4
 
 # Results
-![image](https://github.com/salman-shah-ai/deep-reinforcement-learning-dqn-ddqn-dueldqn/blob/master/Plot/Figure_1.png)
+![image](https://github.com/salman-shah-ai/deep-reinforcement-learning-dqn-ddqn-dueldqn/blob/main/Plot/Figure_1.png)
 the results are the mean of the scores in each 200 episodes of cartpole-v1.
